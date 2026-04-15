@@ -1,0 +1,75 @@
+.dashboard-title {
+    margin-bottom: 24px;
+}
+
+.dashboard-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.stat-label {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    margin-bottom: 8px;
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.stat-value.primary {
+    color: var(--primary);
+}
+
+.stat-value.success {
+    color: var(--success);
+}
+
+.stat-value.danger {
+    color: var(--danger);
+}
+
+.stat-value.warning {
+    color: var(--warning);
+}
+
+.stat-desc {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin-top: 8px;
+}
+
+.invoice-status-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.invoice-status-value {
+    font-size: 1.5rem;
+}
+
+.invoice-status-divider {
+    font-size: 1.5rem;
+    color: var(--border);
+}
+
+.invoice-status-desc {
+    margin-top: 12px;
+}
+
+.dashboard-actions-card {
+    margin-top: 24px;
+}
+
+.dashboard-actions-title {
+    margin-bottom: 16px;
+}
+
+.dashboard-actions-group {
+    display: flex;
+    gap: 16px;
+}

@@ -1,0 +1,290 @@
+.tenant-form-card {
+    border: 2px solid var(--primary);
+    margin-bottom: 24px;
+}
+
+.tenant-form-title {
+    margin-bottom: 16px;
+}
+
+.tenant-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.tenant-form-label {
+    display: block;
+    font-size: 0.875rem;
+    margin-bottom: 4px;
+}
+
+.tenant-form-input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+}
+
+.tenant-form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+
+.tenants-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.tenants-error {
+    padding: 16px;
+    background-color: var(--danger);
+    color: white;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+.tenants-empty {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-muted);
+}
+
+.tenants-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tenants-table th {
+    padding: 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+
+.tenants-table th.text-right {
+    text-align: right;
+}
+
+.tenants-table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.tenants-table td.font-bold {
+    font-weight: bold;
+}
+
+.tenants-table td.text-right {
+    text-align: right;
+}
+
+
+.tenant-profile-container {
+    padding: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.tenant-profile-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 16px;
+}
+
+.tenant-profile-back {
+    text-decoration: none;
+}
+
+.tenant-profile-title {
+    margin: 0;
+}
+
+.tenant-profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 24px;
+}
+
+.tenant-profile-col {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.tenant-avatar-card {
+    text-align: center;
+}
+
+.tenant-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0 auto 16px auto;
+}
+
+.tenant-name {
+    margin: 0 0 8px 0;
+}
+
+.tenant-id {
+    color: var(--text-muted);
+    margin: 0;
+    font-size: 0.875rem;
+}
+
+.tenant-info-list {
+    margin-top: 24px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 0.875rem;
+}
+
+.tenant-info-label {
+    display: block;
+    color: var(--text-muted);
+}
+
+.tenant-section-title {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+}
+
+.contract-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contract-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.contract-card.active {
+    border-left: 4px solid var(--primary);
+}
+
+.contract-card.inactive {
+    border-left: 4px solid var(--text-muted);
+}
+
+.contract-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.contract-room-title {
+    margin: 0 0 4px 0;
+}
+
+.contract-room-type {
+    font-weight: normal;
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.contract-room-location {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.contract-badge {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.contract-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    font-size: 0.875rem;
+    background-color: var(--bg-secondary);
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.contract-detail-label {
+    display: block;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+}
+
+.contract-actions {
+    margin-top: 12px;
+    text-align: right;
+}
+
+.contract-actions .btn {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    text-decoration: none;
+}
+
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.history-table th {
+    padding: 8px;
+    font-weight: normal;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    color: var(--text-muted);
+}
+
+.history-table th.text-right {
+    text-align: right;
+}
+
+.history-table td {
+    padding: 12px 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.history-table td.font-medium {
+    font-weight: 500;
+}
+
+.history-table td.text-right {
+    text-align: right;
+}
+
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+}
+
+.history-actions .btn {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    text-decoration: none;
+}
+
+.history-empty {
+    text-align: center;
+    padding: 24px;
+    color: var(--text-muted);
+}
