@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Horganice 🏢
 
-## Getting Started
+**Horganice** คือ ระบบจัดการหอพักและอพาร์ทเมนต์แบบครบวงจร (Next-Gen Property Management) ที่ออกแบบมาเพื่อช่วยให้เจ้าของหอพักสามารถบริหารจัดการผู้เช่า บิลค่าเช่า และการแจ้งซ่อมได้อย่างมีประสิทธิภาพและทันสมัย
 
-First, run the development server:
+**Horganice** is an all-in-one dormitory and property management system designed to help building owners seamlessly manage tenants, automate billing, and track maintenance requests.
 
+## ✨ Features / ความสามารถหลัก
+
+- **Dashboard & Analytics**: สรุปภาพรวมรายได้และสถานะของห้องพัก (Revenue Overview)
+- **Tenant Management**: จัดการข้อมูลผู้เช่าและการเข้าพัก
+- **Billing & Invoices**: ระบบจัดการบิลค่าเช่า ค่าน้ำ ค่าไฟ และติดตามสถานะการชำระเงินแบบอัตโนมัติ
+- **Maintenance Tracking**: ระบบแจ้งซ่อมและติดตามสถานะการปฏิบัติงาน (เช่น แอร์เสีย, น้ำรั่ว)
+- **Multilingual Support**: รองรับการใช้งาน 2 ภาษา (ภาษาไทย และ ภาษาอังกฤษ)
+
+## 🛠️ Tech Stack / เทคโนโลยีที่ใช้
+
+- **Frontend Framework**: [Next.js](https://nextjs.org/) (App Router, React 19)
+- **Styling**: Vanilla CSS & CSS Modules (Modern & Glassmorphism Design)
+- **Backend & Database**: [Supabase](https://supabase.com/) (PostgreSQL & Authentication)
+
+## 🚀 Getting Started / วิธีการติดตั้งและรันโปรเจค
+
+### Prerequisites
+- Node.js (v18 or newer)
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+1. Clone repository (หากมี URL ของ Git):
+```bash
+git clone <repository-url>
+cd horganice
+```
+
+2. ติดตั้ง Dependencies:
+```bash
+npm install
+# or
+yarn install
+```
+
+3. ตั้งค่า Environment Variables:
+สร้างไฟล์ `.env.local` ในโฟลเดอร์หลักของโปรเจค และใส่ค่า API Key ของ Supabase:
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+4. รัน Development Server:
 ```bash
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. เปิดเบราว์เซอร์และไปที่ [http://localhost:3000](http://localhost:3000) เพื่อดูผลลัพธ์
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 📂 Project Structure / โครงสร้างโปรเจคที่สำคัญ
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `/app` - Next.js App Router (หน้าเว็บ, Layouts และเส้นทางต่างๆ)
+- `/components` - React components ที่สามารถนำไปใช้ซ้ำได้
+- `/contexts` - React Context (เช่น Language Context สำหรับเปลี่ยนภาษา)
+- `/lib` - ฟังก์ชันช่วยเหลือ (Utility functions)
+- `/public` - ไฟล์ Static เช่น รูปภาพ, ไอคอน
+- `/services` - ไฟล์สำหรับการเชื่อมต่อ API และฐานข้อมูลภายนอก (Supabase)
+- `/styles` - ไฟล์ CSS หลัก และ CSS Modules สำหรับแต่ละหน้า
 
-## Learn More
+## 🤝 การสนับสนุน (Contributing)
+หากต้องการร่วมพัฒนา สามารถทำการ Fork และส่ง Pull Request มาได้เลย!
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📄 License
+This project is licensed under the MIT License.
